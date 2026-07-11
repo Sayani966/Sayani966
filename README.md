@@ -9,7 +9,7 @@ Currently exploring Linux, Network Security, and Offensive Security through hand
 
 🔹 Learning Linux Administration
 
-🔹 Exploring Ethical Hacking and Security Labs
+🔹 Exploring EH & Security Labs
 
 🔹 Interested in Offensive Security and Adversary Simulation
 

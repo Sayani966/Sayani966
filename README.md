@@ -3,6 +3,7 @@
 Cybersecurity Student | Networking | Linux | Ethical Hacking
 
 Currently exploring Linux, Network Security, and Offensive Security through hands-on labs and projects.
+
 ## About Me
 
 🔹 CCNA Certified
